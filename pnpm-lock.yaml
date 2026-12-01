@@ -237,8 +237,8 @@ importers:
         specifier: ^3.11.2
         version: 3.11.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-is@19.2.7)(react@19.3.1)(redux@5.0.1)
       worker-timers:
-        specifier: ^8.0.34
-        version: 8.0.34
+        specifier: ^8.0.36
+        version: 8.0.36
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.8
@@ -2923,8 +2923,8 @@ packages:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
     engines: {node: 20 || >=22}
 
-  broker-factory@3.1.15:
-    resolution: {integrity: sha512-ko+aWvgNuP49meGrdjUu7rC+Y+Wai3cCPxP3xWwHsHfehFjOh5ZQM2yC4gEB2UddeZ/YXhm0K1eG/L6fxym2Og==}
+  broker-factory@3.1.16:
+    resolution: {integrity: sha512-Zh4KL+7jykwXi9j9JB4v2l8GZlYZuiUvyHVQFseP1m0yYXVUws9b3d2n6ky4KdPZubG6a7tnrE6LCQRr78jrcw==}
 
   browserslist@4.28.7:
     resolution: {integrity: sha512-JxV13hNrFxqjOc8alRbq9dK1MM79NEXYpma2B2J4wAtpWS5zIEIKqWPGCl7N4o7Uc7B7itylh7SuDujATRyyTw==}
@@ -5463,6 +5463,9 @@ packages:
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
+  tslib@2.9.1:
+    resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
+
   tsscmp@1.0.6:
     resolution: {integrity: sha512-LxhtAkPDTkVCMQjt2h6eBVY28KCjikZqZfMcC15YBeNjkgUpdCfBu5HoiOTDu86v6smE8yOjyEktJ8hlbANHQA==}
     engines: {node: '>=0.6.x'}
@@ -5856,17 +5859,17 @@ packages:
   workbox-window@7.4.1:
     resolution: {integrity: sha512-notZDH2u8VXaqyuD7xaqIfEFi6SRM4SUSd7ewe9PDsVqADuepxX2ZMY3uvuZGxzY5ZOsGC/vD3A/3smFtJt4/A==}
 
-  worker-factory@7.0.50:
-    resolution: {integrity: sha512-hhwc0G+sFwM4qBuhJIUBn2p1Jf8v/FwmLUANBf/Q+Lt2uI8mfIZQhXaZQACodQD4R7Zp6cn/6702bIvNn2puJQ==}
+  worker-factory@7.0.51:
+    resolution: {integrity: sha512-ToDnFkQyWfMzmZX2+bFd5CkjIDjT3i3/JUey1iBP/PNnhGn51eMHrN+iOWzgsKUbBruU+HMNbHll0Jyjfjqaaw==}
 
-  worker-timers-broker@8.0.18:
-    resolution: {integrity: sha512-FrjzDVX1wKfZN0gRbCFqv8VHuTncG4sbI/WGEg4tSSQeIsnwqg4YBYWMAHYLJtUDEYYmiK65UKFrVMVk2irDSg==}
+  worker-timers-broker@8.0.19:
+    resolution: {integrity: sha512-gIdrjG+UAGi2vGYFRWcZyEpDIoaz7b6mBNg96ogWL8eyBUP+EyezWMVQO/j7SHEDDy4roMbPNww00jxjxrTRHg==}
 
-  worker-timers-worker@9.0.15:
-    resolution: {integrity: sha512-KKUe7lZ/Aignr51H6hOUik8LwTnIgojH/1lwhli8A8qIEIyewogZTpNpMW5B6BF7nmwBOkUoTYgf1H3QShcjSA==}
+  worker-timers-worker@9.0.16:
+    resolution: {integrity: sha512-GtU1/uIaR4+4L4vEFqRYWMeSU+Lxok5u8Ie6vnB7R9uOxm2tKajG19CFqNKXx46qSN654BgbYSZiOLY1rIg9yQ==}
 
-  worker-timers@8.0.34:
-    resolution: {integrity: sha512-WXL+Dqsm0G6dnC66rQsvM3tPT2adhbqSirWUCZGglkALOr8ocS0KlpU0iuKbjflJOlu3ydZikMEVrYnHOM9suw==}
+  worker-timers@8.0.36:
+    resolution: {integrity: sha512-wItYRUt2Mgkhiy2usQ72CdhPhItozKVJpD5AlZLi6kOYg1FkwuDwoXeo4r8saFqBUfIXVQ+rYBVzVOJ2WKfRtA==}
 
   wrap-ansi@6.2.0:
     resolution: {integrity: sha512-r6lPcBGxZXlIcymEu7InxDMhdW0KDxpLgoFLcguasxCaJ/SOIZwINatK9KY/tf+ZrlywOKU0UDj3ATXUBfxJXA==}
@@ -8572,12 +8575,12 @@ snapshots:
     dependencies:
       balanced-match: 4.0.4
 
-  broker-factory@3.1.15:
+  broker-factory@3.1.16:
     dependencies:
       '@babel/runtime': 7.29.7
       fast-unique-numbers: 9.0.27
-      tslib: 2.8.1
-      worker-factory: 7.0.50
+      tslib: 2.9.1
+      worker-factory: 7.0.51
 
   browserslist@4.28.7:
     dependencies:
@@ -9282,7 +9285,7 @@ snapshots:
   fast-unique-numbers@9.0.27:
     dependencies:
       '@babel/runtime': 7.29.7
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   fast-uri@3.1.9: {}
 
@@ -11576,6 +11579,8 @@ snapshots:
 
   tslib@2.8.1: {}
 
+  tslib@2.9.1: {}
+
   tsscmp@1.0.6: {}
 
   type-fest@0.16.0: {}
@@ -12042,32 +12047,32 @@ snapshots:
       '@types/trusted-types': 2.0.7
       workbox-core: 7.4.1
 
-  worker-factory@7.0.50:
+  worker-factory@7.0.51:
     dependencies:
       '@babel/runtime': 7.29.7
       fast-unique-numbers: 9.0.27
-      tslib: 2.8.1
+      tslib: 2.9.1
 
-  worker-timers-broker@8.0.18:
+  worker-timers-broker@8.0.19:
     dependencies:
       '@babel/runtime': 7.29.7
-      broker-factory: 3.1.15
+      broker-factory: 3.1.16
       fast-unique-numbers: 9.0.27
-      tslib: 2.8.1
-      worker-timers-worker: 9.0.15
+      tslib: 2.9.1
+      worker-timers-worker: 9.0.16
 
-  worker-timers-worker@9.0.15:
+  worker-timers-worker@9.0.16:
     dependencies:
       '@babel/runtime': 7.29.7
-      tslib: 2.8.1
-      worker-factory: 7.0.50
+      tslib: 2.9.1
+      worker-factory: 7.0.51
 
-  worker-timers@8.0.34:
+  worker-timers@8.0.36:
     dependencies:
       '@babel/runtime': 7.29.7
-      tslib: 2.8.1
-      worker-timers-broker: 8.0.18
-      worker-timers-worker: 9.0.15
+      tslib: 2.9.1
+      worker-timers-broker: 8.0.19
+      worker-timers-worker: 9.0.16
 
   wrap-ansi@6.2.0:
     dependencies:
