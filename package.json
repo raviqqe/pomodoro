@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@fontsource/chelsea-market": "^6.0.0",
-    "@fontsource/roboto": "^6.0.0",
+    "@fontsource/roboto": "^6.0.1",
     "@nanostores/react": "^2.0.1",
     "@raviqqe/react-hooks": "^0.6.12",
     "@sentry/react-router": "^11.29.0",
